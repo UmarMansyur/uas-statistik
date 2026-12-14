@@ -1,0 +1,26 @@
+# === Laporan (jangan ikut ke GitHub) ===
+laporan_uas/
+
+# === Environment & cache Python ===
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+
+# === Arsip besar (jangan push, bisa dibuat ulang / unduh ulang) ===
+*.zip
+
+# === File root yang bukan hasil UAS (pengaman agar `git add .` tetap aman) ===
+/individual+household+electric+power+consumption.zip
+/Panduan*.pdf
+/Template*.pdf
+/UAS_DeretWaktu_*.docx
+/UAS_DeretWaktu_*.pdf
+/UAS_DeretWaktu_*.tex
+
+# === OS & editor ===
+.DS_Store
+.vscode/
+.idea/

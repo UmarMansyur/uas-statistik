@@ -1,0 +1,49 @@
+{
+  "sumber": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "doi": "10.24432/C58K54",
+  "lisensi": "CC BY 4.0",
+  "tanggal_verifikasi_metadata": "2026-12-14",
+  "arsip": "individual+household+electric+power+consumption.zip",
+  "sha256_arsip": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "sha256_txt": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+  "n_mentah": 2075259,
+  "awal_mentah": "2006-12-16 17:24:00",
+  "akhir_mentah": "2010-11-26 21:02:00",
+  "nilai_daya_hilang": 25979,
+  "timestamp_duplikat": 0,
+  "interval_menit": 1,
+  "hari_parsial_dikeluarkan": [
+    "2006-12-16",
+    "2010-11-26"
+  ],
+  "n_harian": 1440,
+  "hari_imputasi": 30,
+  "menit_imputasi_dalam_hari_analisis": 156,
+  "awal_harian": "2006-12-17 00:00:00",
+  "akhir_harian": "2010-11-25 00:00:00",
+  "aturan": "ffill menit limit=5; sum kW/60 jika 1440 menit tersedia; hari tersisa memakai energi t-7 secara kausal",
+  "partisi": {
+    "latih": {
+      "n": 1384,
+      "awal": "2006-12-17",
+      "akhir": "2010-09-30",
+      "hari_imputasi": 30,
+      "menit_imputasi": 155
+    },
+    "uji": {
+      "n": 28,
+      "awal": "2010-10-29",
+      "akhir": "2010-11-25",
+      "hari_imputasi": 0,
+      "menit_imputasi": 0
+    },
+    "validasi": {
+      "n": 28,
+      "awal": "2010-10-01",
+      "akhir": "2010-10-28",
+      "hari_imputasi": 0,
+      "menit_imputasi": 1
+    }
+  },
+  "sha256_csv": "6324b1a5532b032ee792eb38b32a6e36ca69459b3bfb0538804721fd7a584e01"
+}
