@@ -1,6 +1,14 @@
 # === Laporan (jangan ikut ke GitHub) ===
 laporan_uas/
 
+# === Hasil yang dapat dibuat ulang dari kode UAS ===
+/hasil_uas/data/
+/hasil_uas/output/
+/hasil_uas/gambar/
+
+# Salinan folder dari hasil ekstraksi lampiran
+/hasil_uas/hasil_uas/
+
 # === Environment & cache Python ===
 .venv/
 __pycache__/
@@ -8,6 +16,8 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 *.egg-info/
+.env
+.env.*
 
 # === Arsip besar (jangan push, bisa dibuat ulang / unduh ulang) ===
 *.zip
@@ -16,9 +26,14 @@ __pycache__/
 /individual+household+electric+power+consumption.zip
 /Panduan*.pdf
 /Template*.pdf
+/Template*.docx
 /UAS_DeretWaktu_*.docx
 /UAS_DeretWaktu_*.pdf
 /UAS_DeretWaktu_*.tex
+*.aux
+*.log
+*.out
+~$*
 
 # === OS & editor ===
 .DS_Store
